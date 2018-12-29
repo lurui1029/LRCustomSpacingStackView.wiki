@@ -43,8 +43,6 @@ stackView.lr_addArrangedSubview(view2)
 ```
 `lr_addArrangedSubview(_:)` is provided by this library as a UIStackView extension method. It does exactly what `addArrangedSubview(\_:)` does, and additionally allows us to add custom spacing in a new way later. For now, it should look exactly the same as using `addArrangedSubview(_:)`:
 
-![](https://user-images.githubusercontent.com/9585681/50540898-71669a80-0bd5-11e9-9b17-9de893fddeae.png)
-
 LRCustomSpacingStackView offers following methods as extensions to replace UIStackView's builtin ones:
 
 |  LRCustomSpacingStackView | UIStackView |
