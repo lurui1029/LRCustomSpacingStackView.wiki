@@ -1,5 +1,3 @@
-# Getting Started
-
 This article walks you through how to use LRCustomSpacingStackView in practice.
 
 1. Import LRCustomSpacingStackView
